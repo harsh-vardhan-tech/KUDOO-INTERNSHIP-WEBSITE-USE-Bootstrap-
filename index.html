@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noctura — Modern Dining</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Custom -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80">
+
+  <!-- Navbar -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">NOCTURA</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navItems" aria-controls="navItems" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navItems">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-gold btn-sm px-3" href="#contact">Reserve</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero d-flex align-items-center">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-7">
+          <p class="hero-tag text-uppercase mb-3">Fine dining · Since 2014</p>
+          <h1 class="display-2 hero-title mb-4">Where every plate<br>tells a story</h1>
+          <p class="lead text-light-50 mb-5">A modern tasting kitchen built around seasonal produce, slow technique and a candle-lit room that asks you to stay a little longer.</p>
+          <a href="#menu" class="btn btn-gold btn-lg me-3 mb-2">View the Menu</a>
+          <a href="#contact" class="btn btn-outline-light btn-lg mb-2">Book a Table</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About / Highlights -->
+  <section id="about" class="py-6">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <img src="https://images.unsplash.com/photo-1709548145082-04d0cde481d4?crop=entropy&cs=srgb&fm=jpg&q=85&w=1000" alt="Noctura dining room" class="img-fluid rounded-4 shadow-lg">
+        </div>
+        <div class="col-lg-6">
+          <span class="section-label">Our story</span>
+          <h2 class="section-title mb-4">A quiet room, a loud kitchen</h2>
+          <p class="text-light-50 mb-4">We opened Noctura with one idea — that dinner should feel like an evening, not an errand. Our menu changes with the season and our hands shape almost everything in-house, from the cultured butter to the late-night petit fours.</p>
+          <div class="row g-4">
+            <div class="col-sm-4">
+              <div class="stat"><span>12</span><p>Tasting courses</p></div>
+            </div>
+            <div class="col-sm-4">
+              <div class="stat"><span>30+</span><p>Local farms</p></div>
+            </div>
+            <div class="col-sm-4">
+              <div class="stat"><span>4.9</span><p>Guest rating</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="py-6 bg-panel">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-label">The menu</span>
+        <h2 class="section-title">Tonight's selection</h2>
+      </div>
+
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card menu-card h-100">
+            <img src="https://images.unsplash.com/photo-1519077336050-4ca5cac9d64f?crop=entropy&cs=srgb&fm=jpg&q=85&w=800" class="card-img-top" alt="Charred octopus">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start">
+                <h5 class="card-title">Charred Octopus</h5>
+                <span class="price">$24</span>
+              </div>
+              <p class="card-text">Smoked paprika, confit potato and a sharp salsa verde.</p>
+              <span class="badge tag-badge">Starter</span>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card menu-card h-100">
+            <img src="https://images.unsplash.com/photo-1488992783499-418eb1f62d08?crop=entropy&cs=srgb&fm=jpg&q=85&w=800" class="card-img-top" alt="Aged ribeye">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start">
+                <h5 class="card-title">45-Day Ribeye</h5>
+                <span class="price">$42</span>
+              </div>
+              <p class="card-text">Dry-aged beef, bone marrow butter and burnt onion.</p>
+              <span class="badge tag-badge">Main</span>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card menu-card h-100">
+            <img src="https://images.unsplash.com/photo-1692197275441-40c874f40385?crop=entropy&cs=srgb&fm=jpg&q=85&w=800" class="card-img-top" alt="Wild mushroom plate">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start">
+                <h5 class="card-title">Wild Mushroom</h5>
+                <span class="price">$28</span>
+              </div>
+              <p class="card-text">Hand-rolled pasta, aged parmesan and black truffle.</p>
+              <span class="badge tag-badge">Main</span>
+            </div>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card menu-card h-100">
+            <img src="https://images.unsplash.com/photo-1621494268492-d01b98eba7e4?crop=entropy&cs=srgb&fm=jpg&q=85&w=800" class="card-img-top" alt="Seared scallops">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start">
+                <h5 class="card-title">Seared Scallops</h5>
+                <span class="price">$32</span>
+              </div>
+              <p class="card-text">Brown butter, cauliflower cream and toasted hazelnut.</p>
+              <span class="badge tag-badge">Starter</span>
+            </div>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card menu-card h-100">
+            <img src="https://images.unsplash.com/photo-1583354608715-177553a4035e?crop=entropy&cs=srgb&fm=jpg&q=85&w=800" class="card-img-top" alt="Citrus tart">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start">
+                <h5 class="card-title">Burnt Citrus Tart</h5>
+                <span class="price">$16</span>
+              </div>
+              <p class="card-text">Torched meringue, blood orange and vanilla cream.</p>
+              <span class="badge tag-badge">Dessert</span>
+            </div>
+          </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card menu-card h-100">
+            <img src="https://images.pexels.com/photos/36747296/pexels-photo-36747296.jpeg?auto=compress&cs=tinysrgb&w=800" class="card-img-top" alt="House wine">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start">
+                <h5 class="card-title">Cellar Pairing</h5>
+                <span class="price">$38</span>
+              </div>
+              <p class="card-text">Five glasses chosen by our sommelier for the tasting.</p>
+              <span class="badge tag-badge">Wine</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="py-6">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-label">Gallery</span>
+        <h2 class="section-title">Inside the room</h2>
+      </div>
+      <div class="row g-3">
+        <div class="col-6 col-lg-3"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?crop=entropy&cs=srgb&fm=jpg&q=85&w=600" class="img-fluid rounded-3 gallery-img" alt="Restaurant interior"></div>
+        <div class="col-6 col-lg-3"><img src="https://images.unsplash.com/photo-1488992783499-418eb1f62d08?crop=entropy&cs=srgb&fm=jpg&q=85&w=600" class="img-fluid rounded-3 gallery-img" alt="Chef plating"></div>
+        <div class="col-6 col-lg-3"><img src="https://images.pexels.com/photos/4997854/pexels-photo-4997854.jpeg?auto=compress&cs=tinysrgb&w=600" class="img-fluid rounded-3 gallery-img" alt="Candle-lit table"></div>
+        <div class="col-6 col-lg-3"><img src="https://images.unsplash.com/photo-1621494268492-d01b98eba7e4?crop=entropy&cs=srgb&fm=jpg&q=85&w=600" class="img-fluid rounded-3 gallery-img" alt="Dish detail"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Reserve -->
+  <section id="contact" class="py-6 bg-panel">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <span class="section-label">Reservations</span>
+          <h2 class="section-title mb-4">Book your evening</h2>
+          <p class="text-light-50 mb-4">We seat from 6pm till late, Tuesday through Sunday. Drop your details and our host will confirm within the hour.</p>
+          <ul class="list-unstyled contact-list">
+            <li><i class="bi bi-geo-alt"></i> 14 Lantern Street, Old Town</li>
+            <li><i class="bi bi-telephone"></i> +1 (555) 902 4471</li>
+            <li><i class="bi bi-clock"></i> Tue–Sun · 6:00 PM – 11:30 PM</li>
+          </ul>
+        </div>
+        <div class="col-lg-7">
+          <form id="reserveForm" class="row g-3" novalidate>
+            <div class="col-md-6">
+              <label class="form-label">Full name</label>
+              <input type="text" class="form-control" id="name" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Date</label>
+              <input type="date" class="form-control" id="date" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Guests</label>
+              <select class="form-select" id="guests" required>
+                <option value="" selected disabled>Select</option>
+                <option>2 people</option>
+                <option>4 people</option>
+                <option>6 people</option>
+                <option>Private dining</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Notes</label>
+              <textarea class="form-control" id="notes" rows="3" placeholder="Allergies, occasion, anything we should know..."></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-gold btn-lg px-4">Request Table</button>
+            </div>
+            <div class="col-12">
+              <div id="formMsg" class="alert alert-success d-none mb-0" role="alert"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <a class="navbar-brand footer-brand" href="#home">NOCTURA</a>
+          <p class="text-light-50 mt-3 mb-0">A modern tasting kitchen in the heart of Old Town. Seasonal, slow and candle-lit.</p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h6 class="footer-head">Explore</h6>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Reservations</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h6 class="footer-head">Follow us</h6>
+          <div class="social">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="footer-rule my-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <p class="mb-2 mb-md-0 small text-light-50">© 2025 Noctura. All rights reserved.</p>
+        <p class="mb-0 small text-light-50">Crafted with Bootstrap 5</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="toTop" class="btn btn-gold to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
